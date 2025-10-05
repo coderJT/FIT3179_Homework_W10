@@ -1,22 +1,86 @@
-#vis {
-  display: flex;
-  flex-direction: row;
-  font-family: "Roboto", "Sans-serif";
-  width: 100%; 
-  height: 100%; 
-  padding: 3em; 
-  position: relative"
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  margin: 0;
+  font-family: "Roboto", sans-serif;
+  background: #eef2f3;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 4em 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 90vw;
+  max-width: 1400px;
+  gap: 3em;
+}
+
+.section-title {
+  font-family: "Merriweather", serif;
+  font-weight: 700;
+  font-size: 2.2rem;
+  text-align: center;
+  color: #1b2a41;
+  letter-spacing: 0.5px;
+  line-height: 1.3;
+  position: relative;
+  padding-bottom: 0.5em;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 4px;
+  border-radius: 2px;
+  background: #555;
+}
+
+.section-title sup {
+  font-weight: 400;
+  font-size: 1rem;
+  color: #555;
+  letter-spacing: 0.2px;
+}
+
+.vis {
+  width: 100%;
+  border-radius: 16px;
+}
+
+#vis_1 {
+  height: 90vh;
+  background: #f0f0f0;
+}
+
+#vis_2 {
+  height: 70vh;
+  background: #f0f0f0;
+}
+
+#vis_1 .vega-bindings {
+  position: absolute;
+  top: 1em;
+  left: 50%;                    
+  transform: translateX(-50%);  
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100vw;
-  height: 100vh;
-  background: #f0f0f0;
-  padding: 2em;
-  box-sizing: border-box;
+  background: white;
+  padding: 0.4em 1em;
+  border-radius: 8px;
 }
-

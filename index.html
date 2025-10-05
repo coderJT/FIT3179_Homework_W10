@@ -15,12 +15,32 @@
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <div id="vis"></div>
+    <div class="container">
+      <div class="section-title">
+        Global Visitor Distribution to Malaysia
+        <br />
+        <sup
+          >Highlights the leading nations contributing to inbound tourism.
+        </sup>
+      </div>
+      <div class="vis" id="vis_1"></div>
+      <div class="section-title">
+        Foreign Visitor Trends in Malaysia (2023 - 2024)
+        <br />
+        <sup
+          >Monthly inbound data showing changes in foreign tourist arrivals
+          across key regions.</sup
+        >
+      </div>
+      <div class="vis" id="vis_2"></div>
+    </div>
 
     <script>
-      var spec = "js/prop_symbol_map.vg.json";
+      var spec1 = "js/prop_symbol_map.vg.json";
+      var spec2 = "js/visitor_trend.vg.json";
 
-      vegaEmbed("#vis", spec).then(console.log).catch(console.warn);
+      vegaEmbed("#vis_1", spec1).then(console.log).catch(console.warn);
+      vegaEmbed("#vis_2", spec2).then(console.log).catch(console.warn);
     </script>
   </body>
 </html>

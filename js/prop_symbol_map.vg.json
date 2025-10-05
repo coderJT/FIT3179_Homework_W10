@@ -1,20 +1,24 @@
 {
   "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
   "background": "#f0f0f0",
-  "title": {
-    "text": "Top 20 Countries by Visitor Flow to Malaysia in 2024",
-    "anchor": "middle",
-    "fontSize": 30,
-    "fontWeight": "bold",
-    "color": "#000",
-    "font": "Merriweather, serif"
-  },
+  "title": "",
   "width": "container",
   "height": "container",
   "projection": {
     "type": "naturalEarth1",
     "scale": 200
   },
+   "params": [
+    {
+      "name": "selectedYear",
+      "value": "2024",
+      "bind": {
+        "input": "select",
+        "options": ["2023", "2024"],
+        "name": "Select Visitor Count by Year: "
+      }
+    }
+  ],
   "layer": [
     {
       "data": {
@@ -68,7 +72,7 @@
             "fields": ["latitude", "longitude"]
           }
         },
-        {"calculate": "toNumber(datum['2024'])", "as": "visitors"},
+        {"calculate": "toNumber(datum[selectedYear])", "as": "visitors"},
         {"calculate": "toNumber(datum['% GROWTH'])", "as": "growth"}
       ],
       "mark": {
@@ -103,7 +107,7 @@
         "tooltip": [
           {"field": "COUNTRY OF NATIONALITY", "type": "nominal", "title": "Origin Country"},
           {"field": "visitors", "type": "quantitative", "title": "Visitors Count", "format": ",d"},
-          {"field": "growth", "type": "quantitative", "title": "Percentage Growth (%)", "format": ",d"}
+          {"field": "growth", "type": "quantitative", "title": "Percentage Growth (2023 to 2024) (%)", "format": ",d"}
         ]
       }
     }
