@@ -25,19 +25,15 @@
       </div>
       <div class="vis" id="vis_1"></div>
       <div class="section-title">
-        Foreign Visitor Trends in Malaysia (2023 - 2024)
+        Foreign Visitor Reciepts in Malaysia (2023 - 2024)
         <br />
-        <sup
-          >Monthly inbound data showing changes in foreign tourist arrivals
-          across key regions.</sup
-        >
       </div>
       <div class="vis" id="vis_2"></div>
     </div>
 
     <script>
       var spec1 = "js/prop_symbol_map.vg.json";
-      var spec2 = "js/visitor_trend.vg.json";
+      var spec2 = "js/visitor_receipts.vg.json";
 
       vegaEmbed("#vis_1", spec1).then(console.log).catch(console.warn);
       vegaEmbed("#vis_2", spec2).then(console.log).catch(console.warn);

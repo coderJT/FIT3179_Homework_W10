@@ -17,6 +17,15 @@
         "options": ["2023", "2024"],
         "name": "Select Visitor Count by Year: "
       }
+    },
+     {
+      "name": "selectedColor",
+      "value": "reds",
+      "bind": {
+        "input": "select",
+        "options": ["reds", "oranges", "greens"],
+        "name": "Select Color Palette: "
+      }
     }
   ],
   "layer": [
@@ -94,7 +103,7 @@
           "field": "visitors",
           "type": "quantitative",
           "scale": {
-            "scheme": "reds",
+            "scheme": { "expr": "selectedColor" },
             "domain": [20000000, 1],
             "reverse": true
           },
