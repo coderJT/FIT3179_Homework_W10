@@ -77,7 +77,7 @@
           {
             "COUNTRY": "SINGAPORE",
             "Receipts": 27941.65,
-            "text": "Singapore has the highest receipts in 2024"
+            "text": "Singapore is the largest source of receipts in 2024."
           }
         ]
       },
@@ -103,7 +103,7 @@
           {
             "COUNTRY": "CHINA",
             "Receipts": 20866.57,
-            "text": "China visitor receipts continues to grow"
+            "text": "China has the fastest growth in tourist spending."
           }
         ]
       },
@@ -127,9 +127,9 @@
       "data": {
         "values": [
           {
-            "COUNTRY": "INDONESIA",
-            "Receipts": 15323.27,
-            "text": "Indonesia has the 3rd highest receipts value"
+            "COUNTRY": "INDIA",
+            "Receipts": 6112.06,
+            "text": "India has notable expansion among long-haul markets."
           }
         ]
       },
@@ -144,7 +144,7 @@
       },
       "encoding": {
         "x": { "field": "Receipts", "type": "quantitative" },
-        "y": { "datum": "INDONESIA" },
+        "y": { "datum": "INDIA" },
         "text": { "field": "text" }
       }
     }
